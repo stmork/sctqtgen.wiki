@@ -1,3 +1,4 @@
+![](http://vg09.met.vgwort.de/na/6b6bdc4ffeb04711a46107e311bd7105 =1x1)
 This project provides a generator for conneting the [YAKINDU Statecharttools](http://statecharts.org) with a Qt application. Since the concept of incoming and outgoing events is similar to the Qt signal and slot concept it is logical to link both together. Note that the generated code is an Addon onto the already generated C++-Code from SCT. So you need two sgen-files. One to generate the C++ statemachine and one to generate the link layer between the statemachine and your Qt application.
 
 ## Installation
